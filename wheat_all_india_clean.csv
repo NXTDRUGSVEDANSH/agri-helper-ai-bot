@@ -1,0 +1,404 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Madhya Pradesh,Ratlam,Taal APMC,Wheat,Wheat,FAQ,2026-07-23,2556.0,2696.0,2600.0
+Maharashtra,Jalna,Jalana APMC,Wheat,147 Average,Non-FAQ,2026-07-23,2575.0,2575.0,2575.0
+Maharashtra,Yavatmal,Digras APMC,Wheat,Other,FAQ,2026-07-23,2590.0,2590.0,2590.0
+Maharashtra,Wardha,Hinganghat APMC,Wheat,Other,Non-FAQ,2026-07-23,2100.0,2580.0,2300.0
+Maharashtra,Washim,Mangrulpeer APMC,Wheat,Other,FAQ,2026-07-23,2585.0,2650.0,2585.0
+Maharashtra,Palghar,Ulhasnagar APMC,Wheat,Other,FAQ,2026-07-23,3000.0,3500.0,3250.0
+Uttar Pradesh,Agra,Achnera APMC,Wheat,Dara,FAQ,2026-07-23,2480.0,2621.0,2547.19
+Uttar Pradesh,Etah,Aliganj APMC,Wheat,Medium,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Etah,Aliganj APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Maharashtra,Pune,Dound APMC,Wheat,Maharashtra 2189,Non-FAQ,2026-07-23,2551.0,2551.0,2551.0
+Maharashtra,Jalgaon,Amalner APMC,Wheat,Other,Non-FAQ,2026-07-23,2425.0,2582.0,2582.0
+Maharashtra,Beed,Beed APMC,Wheat,Other,Non-FAQ,2026-07-23,2186.0,2500.0,2413.0
+Maharashtra,Ahilyanagar,Rahuri(Vambori) APMC,Wheat,Other,FAQ,2026-07-23,2590.0,2590.0,2590.0
+Gujarat,Patan,Radhanpur APMC,Wheat,Other,Local,2026-07-23,2455.0,2650.0,2550.0
+Gujarat,Banaskanth,Palanpur APMC,Wheat,Deshi,Local,2026-07-23,2592.5,2592.5,2592.5
+Maharashtra,Nagpur,Nagpur APMC,Wheat,Sharbati,FAQ,2026-07-23,3200.0,3500.0,3425.0
+Maharashtra,Nashik,Sinner APMC,Wheat,Other,FAQ,2026-07-23,2585.0,2660.0,2600.0
+Gujarat,Rajkot,Jasdan APMC,Wheat,2189 No. 2,FAQ,2026-07-23,2375.0,2755.0,2505.0
+Uttar Pradesh,Gonda,Colonelganj APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2550.0,2495.29
+Uttar Pradesh,Deoria,Devariya APMC,Wheat,Sonalika,FAQ,2026-07-23,2589.97,2616.92,2597.28
+Uttar Pradesh,Gautam Budh Nagar,Dankaur APMC,Wheat,Other,FAQ,2026-07-23,2585.0,2585.0,2585.0
+Uttar Pradesh,Jhansi,Chirgaon APMC,Wheat,Deshi,FAQ,2026-07-23,2400.0,2405.0,2401.98
+Uttar Pradesh,Aligarh,Aligarh APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2505.0,2502.47
+Uttar Pradesh,Pillibhit,Bishalpur APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2500.0,2408.92
+Uttar Pradesh,Chitrakut,Karvi APMC,Wheat,Other,FAQ,2026-07-23,2300.0,2300.0,2300.0
+Uttar Pradesh,Jalaun (Orai),Kadaura APMC,Wheat,Super Fine,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Madhya Pradesh,Narsinghpur,Gadarwada APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2400.0,2592.0,2500.0
+Madhya Pradesh,Dindori,Gorakhpur APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2300.0,2300.0,2300.0
+Madhya Pradesh,Chhatarpur,Rajnagar APMC,Wheat,Mill Quality,FAQ,2026-07-23,2395.0,2415.0,2400.0
+Uttar Pradesh,Hamirpur,Maudaha APMC,Wheat,Other,FAQ,2026-07-23,2330.0,2450.0,2417.17
+Madhya Pradesh,Tikamgarh,Khargapur APMC,Wheat,Mill Quality,FAQ,2026-07-23,2495.0,2505.0,2500.0
+Madhya Pradesh,Tikamgarh,Tikamgarh APMC,Wheat,Mill Quality,FAQ,2026-07-23,2470.0,2490.0,2490.0
+Madhya Pradesh,Panna,Pawai APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2450.0,2450.0,2450.0
+Madhya Pradesh,Chhatarpur,Bakswaha APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2385.0,2425.0,2425.0
+Madhya Pradesh,Sagar,Deori APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2415.0,2461.0,2461.0
+Madhya Pradesh,Morena,Banmorkalan APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2400.0,2400.0,2400.0
+Madhya Pradesh,Bhind,Bhind APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2475.0,2542.0,2542.0
+Madhya Pradesh,Shivpuri,Shivpuri APMC,Wheat,Wheat,FAQ,2026-07-23,2460.0,2490.0,2475.0
+Madhya Pradesh,Shivpuri,Badarwas APMC,Wheat,Wheat,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Madhya Pradesh,Ratlam,Sailana APMC,Wheat,Wheat,FAQ,2026-07-23,2301.0,2951.0,2870.0
+Madhya Pradesh,Ratlam,Ratlam APMC,Wheat,Wheat,FAQ,2026-07-23,2340.0,3104.0,2820.0
+Madhya Pradesh,Neemuch,Javad APMC,Wheat,Wheat,FAQ,2026-07-23,2375.0,2497.0,2490.0
+Madhya Pradesh,Mandsaur,Sitmau APMC,Wheat,Lokwan,FAQ,2026-07-23,2460.0,2860.0,2551.0
+Madhya Pradesh,Mandsaur,Sitmau APMC,Wheat,Lokwan,Non-FAQ,2026-07-23,2400.0,2400.0,2400.0
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Wheat,Wheat,FAQ,2026-07-23,2430.0,2650.0,2605.0
+Uttar Pradesh,Kasganj,Kasganj APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2550.0,2520.07
+Uttar Pradesh,Kasganj,Kasganj APMC,Wheat,Deshi,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Lakhimpur,Golagokarnath APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2415.0,2409.07
+Uttar Pradesh,Fatehpur,Bindki APMC,Wheat,Kalawal,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Fatehpur,Bindki APMC,Wheat,Other,FAQ,2026-07-23,2400.0,2430.0,2405.65
+Uttar Pradesh,Fatehpur,Bindki APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2540.0,2448.76
+Madhya Pradesh,Badwani,Anjad APMC,Wheat,Wheat,FAQ,2026-07-23,2400.0,2560.0,2560.0
+Madhya Pradesh,Khargone,Karhi APMC,Wheat,Wheat,FAQ,2026-07-23,2500.0,2595.0,2595.0
+Madhya Pradesh,Khargone,Bhikangaon APMC,Wheat,Wheat,FAQ,2026-07-23,2450.0,2725.0,2500.0
+Uttar Pradesh,Maharajganj,Anandnagar APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2440.0,2415.03
+Madhya Pradesh,Hoshangabad,Semriharchand APMC,Wheat,Mill Quality,FAQ,2026-07-23,2368.0,2505.0,2505.0
+Maharashtra,Buldhana,Deoulgaon Raja APMC,Wheat,Other,FAQ,2026-07-23,2599.0,2599.0,2599.0
+Madhya Pradesh,Raisen,Gairatganj APMC,Wheat,Wheat,FAQ,2026-07-23,2505.0,2590.0,2590.0
+Madhya Pradesh,Raisen,Begamganj APMC,Wheat,Wheat,FAQ,2026-07-23,2500.0,2705.0,2585.0
+Madhya Pradesh,Raisen,Begamganj APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2350.0,2650.0,2580.0
+West Bengal,Bankura,Khatra APMC,Wheat,Sonalika,FAQ,2026-07-23,2700.0,3000.0,2800.0
+Uttar Pradesh,Shahjahanpur,Tilhar APMC,Wheat,Dara,FAQ,2026-07-23,2430.0,2430.0,2430.0
+Uttar Pradesh,Bulandshahar,Sikarpur APMC,Wheat,Other,FAQ,2026-07-23,2455.0,2455.0,2455.0
+Uttar Pradesh,Jaunpur,Shahganj APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Raebarelli,Salon APMC,Wheat,Medium,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Barabanki,Safdarganj APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Badaun,Shahaswan APMC,Wheat,Other,FAQ,2026-07-23,2430.0,2500.0,2460.52
+Uttar Pradesh,Prayagraj,Prayagraj APMC,Wheat,Deshi,FAQ,2026-07-23,2250.0,2250.0,2250.0
+Uttar Pradesh,Prayagraj,Prayagraj APMC,Wheat,Dara,FAQ,2026-07-23,2250.0,2250.0,2250.0
+Uttar Pradesh,Shravasti,Payagpur APMC,Wheat,Medium,FAQ,2026-07-23,2450.0,2505.0,2465.11
+Uttar Pradesh,Mathura,Mathura APMC,Wheat,Deshi,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Sitapur,Mehmoodabad APMC,Wheat,Dara,FAQ,2026-07-23,2480.0,2480.0,2480.0
+Madhya Pradesh,Shajapur,Shujalpur APMC,Wheat,Wheat,FAQ,2026-07-23,2600.0,2690.0,2690.0
+Madhya Pradesh,Shajapur,Shajapur APMC,Wheat,Wheat,FAQ,2026-07-23,2231.0,2790.0,2470.0
+Madhya Pradesh,Seoni,Keolari APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2405.0,2405.0,2405.0
+Uttar Pradesh,Gorakhpur,Gorakhpur APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Etawah,Bharthna APMC,Wheat,Medium Fine,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Etawah,Bharthna APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Basti,Basti APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2575.0,2486.78
+Uttar Pradesh,Bareilly,Bareilly APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2450.0,2459.0,2454.59
+Gujarat,Patan,Siddhpur APMC,Wheat,Hybrid,FAQ,2026-07-23,2500.0,2670.0,2585.0
+West Bengal,Nadia,Karimpur APMC,Wheat,Local,Grade Range-1,2026-07-23,2700.0,2800.0,2700.0
+Gujarat,Gandhinagar,Mansa APMC,Wheat,Local,Local,2026-07-23,2585.0,2605.0,2590.0
+Gujarat,Patan,Harij APMC,Wheat,Other,Local,2026-07-23,2175.0,2505.0,2340.0
+Uttar Pradesh,Shahjahanpur,Meeranpur Katra APMC,Wheat,Other,FAQ,2026-07-23,2440.0,2440.0,2440.0
+Rajasthan,Pali,Sumerpur APMC,Wheat,Other,Non-FAQ,2026-07-23,2400.0,2691.0,2546.0
+Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2515.0,2515.0,2515.0
+Uttar Pradesh,Kushinagar,Kushinagar APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Mainpuri,Mainpuri APMC,Wheat,Other,FAQ,2026-07-23,2491.0,2491.0,2491.0
+Uttar Pradesh,Mainpuri,Mainpuri APMC,Wheat,Medium,FAQ,2026-07-23,2400.0,2491.0,2481.86
+Uttar Pradesh,Lucknow,Lucknow APMC,Wheat,Local,FAQ,2026-07-23,2510.0,2510.0,2510.0
+Uttar Pradesh,Hardoi,Hardoi APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2450.0,2408.63
+Karnataka,Dharwad,APMC Hubballi,Wheat,Jawari,Local,2026-07-23,2219.0,2219.0,2219.0
+Madhya Pradesh,Satna,Mehar APMC,Wheat,Local,Non-FAQ,2026-07-23,2455.0,2490.0,2490.0
+Madhya Pradesh,Guna,Aron APMC,Wheat,Wheat,FAQ,2026-07-23,2470.0,2726.0,2726.0
+Madhya Pradesh,Guna,Guna APMC,Wheat,Wheat,FAQ,2026-07-23,2455.0,4400.0,2700.0
+Madhya Pradesh,Shajapur,Susner APMC,Wheat,Wheat,FAQ,2026-07-23,2450.0,2450.0,2450.0
+West Bengal,Murshidabad,Beldanga APMC,Wheat,Other,FAQ,2026-07-23,2350.0,2450.0,2400.0
+Rajasthan,Jodhpur,Osiyan Mathania APMC,Wheat,Local,Local,2026-07-23,2300.0,2400.0,2350.0
+Uttar Pradesh,Sitapur,Mehmoodabad APMC,Wheat,Other,FAQ,2026-07-23,2480.0,2580.0,2528.74
+Madhya Pradesh,Seoni,Chhpara APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2450.0,2500.0,2500.0
+Madhya Pradesh,Rewa,Rewa APMC,Wheat,Mill Quality,FAQ,2026-07-23,2468.0,2609.0,2576.0
+Uttar Pradesh,Firozabad,Firozabad APMC,Wheat,Dara,FAQ,2026-07-23,2540.0,2540.0,2540.0
+Uttar Pradesh,Badaun,Badayoun APMC,Wheat,Wheat-Organic,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Rajasthan,Kota,Ramganjmandi APMC,Wheat,Other,Local,2026-07-23,2474.0,2680.0,2540.0
+Uttar Pradesh,Lucknow,Lucknow APMC,Wheat,Medium,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Bahraich,Risia APMC,Wheat,Dara,FAQ,2026-07-23,2250.0,2250.0,2250.0
+Madhya Pradesh,Narsinghpur,Gotegaon APMC,Wheat,Wheat,FAQ,2026-07-23,2505.0,2620.0,2571.0
+Madhya Pradesh,Shivpuri,Kolaras APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2510.0,2560.0,2525.0
+Madhya Pradesh,Guna,Raghogarh APMC,Wheat,Wheat,FAQ,2026-07-23,2460.0,2510.0,2475.0
+Madhya Pradesh,Alirajpur,Jobat APMC,Wheat,Wheat,FAQ,2026-07-23,2550.0,2550.0,2550.0
+Uttar Pradesh,Muzaffarnagar,Shahpur APMC,Wheat,Dara,FAQ,2026-07-23,2535.0,2535.0,2535.0
+Rajasthan,Baran,Galla Chhipabarod - Chhabra APMC,Wheat,Other,Local,2026-07-23,2551.0,2798.0,2674.0
+Uttar Pradesh,Shahjahanpur,Jalalabad APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2430.0,2430.0,2430.0
+Uttar Pradesh,Mahoba,Charkhari APMC,Wheat,Dara,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Gujarat,Sabarkantha,Talod APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2745.0,2597.0
+Rajasthan,Baran,Anta APMC,Wheat,Other,Local,2026-07-23,2450.0,2600.0,2525.0
+Uttar Pradesh,Banda,Atarra APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Gautam Budh Nagar,Jewar APMC,Wheat,Deshi,FAQ,2026-07-23,2550.0,2550.0,2550.0
+Uttar Pradesh,Jalaun (Orai),Madhogarh APMC,Wheat,Dara,FAQ,2026-07-23,2420.0,2420.0,2420.0
+Gujarat,Surendranagar,Chotila APMC,Wheat,Local,FAQ,2026-07-23,2450.0,2700.0,2600.0
+Uttar Pradesh,Sitapur,Sidhauli APMC,Wheat,Dara,FAQ,2026-07-23,2405.0,2415.0,2409.49
+Uttar Pradesh,Balrampur,Utraula APMC,Wheat,Dara,FAQ,2026-07-23,2420.0,2500.0,2473.21
+Gujarat,Sabarkantha,Himatnagar APMC,Wheat,Sonalika,Local,2026-07-23,2500.0,2855.0,2650.0
+Maharashtra,Jalgaon,Chalisgaon APMC,Wheat,Other,Non-FAQ,2026-07-23,2401.0,2584.0,2446.0
+Rajasthan,Dausa,Mandawar APMC,Wheat,Other,FAQ,2026-07-23,2441.0,2475.0,2458.0
+Chattisgarh,Kabirdham,Kawardha APMC,Wheat,Deshi,FAQ,2026-07-23,2560.0,2560.0,2560.0
+Madhya Pradesh,Harda,Timarni APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2522.0,2522.0,2522.0
+Madhya Pradesh,Bhind,Mow APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2400.0,2450.0,2400.0
+Madhya Pradesh,Vidisha,Sironj APMC,Wheat,Wheat,FAQ,2026-07-23,2360.0,2590.0,2590.0
+Madhya Pradesh,Raisen,Gairatganj APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2400.0,2715.0,2415.0
+Uttar Pradesh,Kanpur,Baripaal APMC,Wheat,Dara,FAQ,2026-07-23,2420.0,2440.0,2430.26
+Uttar Pradesh,Shahjahanpur,Powayan APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2500.0,2460.59
+Gujarat,Rajkot,Jetpur(Dist.Rajkot) APMC,Wheat,Lokwan,FAQ,2026-07-23,2100.0,2500.0,2450.0
+Gujarat,Morbi,Vankaner APMC,Wheat,Lokwan,FAQ,2026-07-23,2200.0,2725.0,2500.0
+West Bengal,Murshidabad,Jangipur APMC,Wheat,Deshi,FAQ,2026-07-23,2400.0,2500.0,2450.0
+Uttar Pradesh,Hardoi,Sandila APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2470.0,2467.99
+Uttar Pradesh,Unnao,Unnao APMC,Wheat,Other,FAQ,2026-07-23,2585.0,2585.0,2585.0
+Uttar Pradesh,Badaun,Ujhani APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Balrampur,Tulsipur APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Ambedkarnagar,Tanda Akbarpur APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2500.0,2407.02
+Rajasthan,Udaipur,Fatehnagar APMC,Wheat,Local,FAQ,2026-07-23,2550.0,2710.0,2677.0
+Uttar Pradesh,Hathras,Shadabad APMC,Wheat,Other,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Uttar Pradesh,Hathras,Shadabad APMC,Wheat,Dara,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Uttar Pradesh,Kanpur Dehat,Rura APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Kanpur Dehat,Rura APMC,Wheat,Sharbati,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Kanpur Dehat,Rura APMC,Wheat,Other,FAQ,2026-07-23,2400.0,2540.0,2431.88
+Uttar Pradesh,Pratapgarh,Pratapgarh APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Mahoba,Panwari APMC,Wheat,Mill Quality,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Gujarat,Mehsana,Mehsana APMC,Wheat,Local,Local,2026-07-23,2350.0,2655.0,2500.0
+Uttar Pradesh,Varanasi,Varanasi APMC,Wheat,Dara,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Madhya Pradesh,Guna,Kumbhraj APMC,Wheat,Wheat,FAQ,2026-07-23,2570.0,2775.0,2570.0
+Madhya Pradesh,Dewas,Sonkatch APMC,Wheat,Wheat,FAQ,2026-07-23,2000.0,2664.0,2471.0
+Madhya Pradesh,Betul,Multai APMC,Wheat,Mill Quality,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Maharashtra,Akola,Akot APMC,Wheat,147 Average,Non-FAQ,2026-07-23,2495.0,2535.0,2535.0
+Madhya Pradesh,Jhabua,Jhabua APMC,Wheat,Wheat,FAQ,2026-07-23,2550.0,2635.0,2635.0
+Madhya Pradesh,Umariya,Umariya APMC,Wheat,Wheat,FAQ,2026-07-23,2200.0,2480.0,2480.0
+Madhya Pradesh,Dindori,Dindori APMC,Wheat,Local,Non-FAQ,2026-07-23,2250.0,2450.0,2300.0
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Wheat,Malwa Shakti,Non-FAQ,2026-07-23,2528.0,2531.0,2531.0
+Madhya Pradesh,Hoshangabad,Itarsi APMC,Wheat,Wheat,FAQ,2026-07-23,2215.0,2612.0,2603.0
+Madhya Pradesh,Betul,Betul APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2300.0,2305.0,2305.0
+Madhya Pradesh,Morena,Morena APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2511.0,2570.0,2570.0
+Madhya Pradesh,Katni,Katni APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2511.0,2581.0,2554.0
+Madhya Pradesh,Vidisha,Ganjbasoda APMC,Wheat,PISSI,FAQ,2026-07-23,2570.0,2570.0,2570.0
+Madhya Pradesh,Dewas,Dewas APMC,Wheat,Local,FAQ,2026-07-23,2530.0,2530.0,2530.0
+Karnataka,Bengaluru,Bengaluru APMC,Wheat,Local,FAQ,2026-07-23,3200.0,4500.0,3850.0
+Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Wheat,Sharbati,FAQ,2026-07-23,3295.0,4825.0,4825.0
+Gujarat,Dahod,Zalod(Sanjeli) APMC,Wheat,Other,Grade Range-2,2026-07-23,2525.0,2525.0,2525.0
+Gujarat,Anand,Khambhat(Grain Market) APMC,Wheat,Other,Local,2026-07-23,2000.0,2500.0,2250.0
+Madhya Pradesh,Shehdol,Beohari APMC,Wheat,Mill Quality,FAQ,2026-07-23,2200.0,2370.0,2370.0
+Madhya Pradesh,Shehdol,Shahdol APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2300.0,2400.0,2400.0
+Madhya Pradesh,Rewa,Hanumana APMC,Wheat,Mill Quality,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Madhya Pradesh,Sagar,Khurai APMC,Wheat,Wheat,FAQ,2026-07-23,78.0,2716.0,2716.0
+Madhya Pradesh,Chhindwara,Chaurai APMC,Wheat,Mill Quality,FAQ,2026-07-23,2400.0,2599.0,2500.0
+Madhya Pradesh,Sagar,Banda APMC,Wheat,Wheat,FAQ,2026-07-23,2417.0,2560.0,2510.0
+Madhya Pradesh,Sagar,Rehli APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2415.0,2573.0,2450.0
+Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,Wheat,Medium,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Sambhal,Muradabad APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2510.0,2503.47
+Uttar Pradesh,Lalitpur,Lalitpur APMC,Wheat,Medium,FAQ,2026-07-23,2351.0,2435.0,2409.68
+Uttar Pradesh,Lakhimpur,Lakhimpur APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2550.0,2459.85
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Wheat,Hybrid,FAQ,2026-07-23,2520.0,2520.0,2520.0
+Maharashtra,Beed,Gevrai APMC,Wheat,Other,Non-FAQ,2026-07-23,2500.0,2541.0,2510.0
+Maharashtra,Beed,Gevrai APMC,Wheat,Other,FAQ,2026-07-23,2620.0,2700.0,2650.0
+Uttar Pradesh,Bulandshahar,Sikanderabad APMC,Wheat,Local,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Bulandshahar,Sikanderabad APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2520.0,2508.99
+Uttar Pradesh,Bahraich,Naanpara APMC,Wheat,Dara,FAQ,2026-07-23,2425.0,2550.0,2437.71
+Madhya Pradesh,Rewa,Rewa APMC,Wheat,Wheat,FAQ,2026-07-23,2450.0,2475.0,2450.0
+Uttar Pradesh,Siddharth Nagar,Shohratgarh APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2500.0,2465.63
+Gujarat,Amreli,Babra APMC,Wheat,Medium,FAQ,2026-07-23,2525.0,2630.0,2575.0
+Gujarat,Botad,Botad APMC,Wheat,Local,Local,2026-07-23,2415.0,2645.0,2580.0
+Gujarat,Rajkot,Rajkot APMC,Wheat,Sharbati,FAQ,2026-07-23,2400.0,2960.0,2625.0
+Uttar Pradesh,Shravasti,Bhinga APMC,Wheat,Dara,FAQ,2026-07-23,2430.0,2500.0,2459.21
+Uttar Pradesh,Shravasti,Bhinga APMC,Wheat,Medium,FAQ,2026-07-23,2430.0,2430.0,2430.0
+Madhya Pradesh,Khandwa,Mundi APMC,Wheat,Wheat,FAQ,2026-07-23,2479.0,2590.0,2567.0
+Madhya Pradesh,Mandsaur,Daloda APMC,Wheat,Lokwan,FAQ,2026-07-23,2513.0,2801.0,2653.0
+Madhya Pradesh,Shajapur,Akodiya APMC,Wheat,Wheat,FAQ,2026-07-23,2403.0,2511.0,2511.0
+Madhya Pradesh,Vidisha,Gulabganj APMC,Wheat,Wheat,FAQ,2026-07-23,2950.0,3000.0,3000.0
+Madhya Pradesh,Dindori,Shahpura APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2352.0,2376.0,2376.0
+Gujarat,Amreli,Rajula APMC,Wheat,PISSI,Local,2026-07-23,2585.0,2665.0,2625.0
+Madhya Pradesh,Harda,Khirakiya APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2381.0,2608.0,2578.0
+Uttar Pradesh,Hardoi,Madhoganj APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2550.0,2550.0,2550.0
+Uttar Pradesh,Mathura,Kosikalan APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2600.0,2500.0
+West Bengal,Bankura,Bishnupur(Bankura) APMC,Wheat,Sonalika,FAQ,2026-07-23,2700.0,3000.0,2800.0
+Rajasthan,Baran,Kawai Salpura - Atru APMC,Wheat,Other,Local,2026-07-23,2700.0,2736.0,2718.0
+Uttar Pradesh,Shahjahanpur,Meeranpur Katra APMC,Wheat,Dara,FAQ,2026-07-23,2440.0,2510.0,2460.19
+Rajasthan,Bikaner,Sridungargarh APMC,Wheat,Other,Local,2026-07-23,2610.0,2610.0,2610.0
+Rajasthan,Ganganagar,Gajsinghpur APMC,Wheat,Other,Local,2026-07-23,2151.0,2570.0,2491.0
+Rajasthan,Jhalawar,Khanpur APMC,Wheat,Other,FAQ,2026-07-23,2350.0,2750.0,2510.0
+Rajasthan,Ganganagar,Rawla APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Madhya Pradesh,Sidhi,Sidhi APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2220.0,2410.0,2300.0
+Uttar Pradesh,Amroha,Dhanaura APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2530.0,2511.18
+Uttar Pradesh,Lucknow,Banthara APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2740.0,2625.36
+Uttar Pradesh,Mahoba,Charkhari APMC,Wheat,Deshi,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Uttar Pradesh,Rampur,Milak APMC,Wheat,Other,FAQ,2026-07-23,2501.0,2515.0,2506.11
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2535.0,2510.34
+Uttar Pradesh,Jalaun (Orai),Madhogarh APMC,Wheat,Local,FAQ,2026-07-23,2420.0,2420.0,2420.0
+Rajasthan,Kota,Itawa APMC,Wheat,Other,Local,2026-07-23,2540.0,2776.0,2658.0
+Uttar Pradesh,Gorakhpur,Sehjanwa APMC,Wheat,Deshi,FAQ,2026-07-23,2460.0,2490.0,2474.19
+Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Wheat,Kalyan,FAQ,2026-07-23,2115.0,2790.0,2463.0
+Uttar Pradesh,Ayodhya,Ayodhya APMC,Wheat,Medium,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Uttar Pradesh,Ayodhya,Ayodhya APMC,Wheat,Dara,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Maharashtra,Buldhana,Mehekar APMC,Wheat,Other,Non-FAQ,2026-07-23,2000.0,2500.0,2300.0
+Uttar Pradesh,Lalitpur,Lalitpur APMC,Wheat,Super Fine,FAQ,2026-07-23,2351.0,2358.0,2355.43
+Rajasthan,Pratapgarh,Chhotisadri APMC,Wheat,Local,Local,2026-07-23,2400.0,2840.0,2620.0
+Madhya Pradesh,Rajgarh,Jeerapur APMC,Wheat,Wheat,FAQ,2026-07-23,2140.0,2580.0,2570.0
+Uttar Pradesh,Bareilly,Bareilly APMC,Wheat,Other,FAQ,2026-07-23,2454.0,2455.0,2454.5
+Uttar Pradesh,Balrampur,Balrampur APMC,Wheat,Dara,FAQ,2026-07-23,2300.0,2600.0,2471.27
+Gujarat,Dahod,Dahod APMC,Wheat,147 Average,Local,2026-07-23,2760.0,2800.0,2780.0
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Wheat,PBW-343,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Badaun,Dataganj APMC,Wheat,PBW-343,FAQ,2026-07-23,2451.0,2451.0,2451.0
+Uttar Pradesh,Auraiya,Dibiapur APMC,Wheat,Dara,FAQ,2026-07-23,2360.0,2400.0,2381.13
+Uttar Pradesh,Kanpur Dehat,Pukharayan APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Banda,Atarra APMC,Wheat,Medium,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Banda,Atarra APMC,Wheat,Deshi,FAQ,2026-07-23,2450.0,2500.0,2468.38
+Uttar Pradesh,Siddharth Nagar,Bansi APMC,Wheat,Dara,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Uttar Pradesh,Gautam Budh Nagar,Jewar APMC,Wheat,Dara,FAQ,2026-07-23,2520.0,2550.0,2542.53
+Uttar Pradesh,Bahraich,Mihipurwa APMC,Wheat,Other,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Rajasthan,Sikar,Palsana APMC,Wheat,147 Average,FAQ,2026-07-23,2400.0,2520.0,2450.0
+Gujarat,Gir Somnath,Veraval APMC,Wheat,Medium Fine,FAQ,2026-07-23,2250.0,2675.0,2545.0
+Uttar Pradesh,Auraiya,Auraiya APMC,Wheat,Medium,FAQ,2026-07-23,2500.0,2550.0,2540.18
+Uttar Pradesh,Baghpat,Khekda APMC,Wheat,Dara,FAQ,2026-07-23,2550.0,2550.0,2550.0
+Uttar Pradesh,Ghazipur,Jangipura APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Bulandshahar,Jahangirabad APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Hathras,Haathras APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Maharajganj,Anandnagar APMC,Wheat,Wheat-Organic,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Madhya Pradesh,Jhabua,Petlawad APMC,Wheat,Wheat,FAQ,2026-07-23,2300.0,2510.0,2500.0
+Uttar Pradesh,Unnao,Bangarmau APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2450.0,2445.89
+Uttar Pradesh,Bareilly,Bareilly APMC,Wheat,Dara,FAQ,2026-07-23,2450.0,2500.0,2495.79
+Madhya Pradesh,Rajgarh,Jeerapur APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2560.0,2560.0,2560.0
+Madhya Pradesh,Bhind,Mehgaon APMC,Wheat,Wheat,FAQ,2026-07-23,2400.0,2455.0,2400.0
+Madhya Pradesh,Burhanpur,Burhanpur APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2568.0,2582.0,2582.0
+Uttar Pradesh,Etah,Etah APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Maharashtra,Solapur,SHRI.SIDDHESHWAR  APMC,Wheat,Sharbati,FAQ,2026-07-23,2610.0,4130.0,3665.0
+Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,Wheat,Other,FAQ,2026-07-23,2600.0,2775.0,2687.0
+Maharashtra,Amarawati,Amarawati APMC,Wheat,Other,Non-FAQ,2026-07-23,2450.0,2584.0,2517.0
+Maharashtra,Akola,Telhara APMC,Wheat,Other,Non-FAQ,2026-07-23,2300.0,2549.0,2460.0
+Gujarat,Rajkot,Upleta APMC,Wheat,Local,Local,2026-07-23,2250.0,2575.0,2500.0
+Maharashtra,Washim,Manora APMC,Wheat,Other,Non-FAQ,2026-07-23,2560.0,2580.0,2571.0
+Rajasthan,Udaipur,Udaipur (Grain) APMC,Wheat,Farmi,FAQ,2026-07-23,3110.0,3110.0,3110.0
+Uttar Pradesh,Badaun,Badayoun APMC,Wheat,Dara,FAQ,2026-07-23,2500.0,2550.0,2510.09
+Uttar Pradesh,Mainpuri,Mainpuri APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Lucknow,Lucknow APMC,Wheat,Medium Fine,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Lucknow,Lucknow APMC,Wheat,Dara,FAQ,2026-07-23,2590.0,2590.0,2590.0
+Uttar Pradesh,Lucknow,Lucknow APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Rajasthan,Pratapgarh,Pratapgarh APMC,Wheat,Other,FAQ,2026-07-23,2550.0,2830.0,2700.0
+Madhya Pradesh,Damoh,Damoh APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2360.0,2375.0,2360.0
+Madhya Pradesh,Ashoknagar,Shadora APMC,Wheat,Wheat,FAQ,2026-07-23,2910.0,2910.0,2910.0
+Madhya Pradesh,Ashoknagar,Isagarh APMC,Wheat,Sharbati,FAQ,2026-07-23,2510.0,2525.0,2525.0
+Madhya Pradesh,Guna,Binaganj APMC,Wheat,Wheat,FAQ,2026-07-23,2470.0,2530.0,2505.0
+Madhya Pradesh,Datia,Sevda APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2416.0,2485.0,2485.0
+Madhya Pradesh,Shajapur,Kalapipal APMC,Wheat,Wheat,FAQ,2026-07-23,2441.0,2726.0,2726.0
+Uttar Pradesh,Gorakhpur,Gorakhpur APMC,Wheat,Medium,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Maharashtra,Amarawati,Achalpur APMC,Wheat,Other,Non-FAQ,2026-07-23,2300.0,2500.0,2400.0
+Maharashtra,Jalgaon,APMC CHOPADA,Wheat,Other,Non-FAQ,2026-07-23,2515.0,2562.0,2562.0
+Maharashtra,Nagpur,Savner APMC,Wheat,Other,Non-FAQ,2026-07-23,2438.0,2445.0,2445.0
+Maharashtra,Nashik,Lasalgaon(Niphad) APMC,Wheat,Maharashtra 2189,FAQ,2026-07-23,2619.0,2637.0,2619.0
+Madhya Pradesh,Burhanpur,Burhanpur APMC,Wheat,Wheat,FAQ,2026-07-23,2500.0,2560.0,2560.0
+Madhya Pradesh,Indore,Mhow APMC,Wheat,Wheat,FAQ,2026-07-23,2471.0,2750.0,2471.0
+Madhya Pradesh,Khargone,Khargone APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2600.0,2600.0,2600.0
+Madhya Pradesh,Betul,Betul APMC,Wheat,Mill Quality,FAQ,2026-07-23,2545.0,2660.0,2612.0
+Madhya Pradesh,Raisen,Raisen APMC,Wheat,Wheat,FAQ,2026-07-23,2560.0,2560.0,2560.0
+Madhya Pradesh,Vidisha,Ganjbasoda APMC,Wheat,Sharbati,FAQ,2026-07-23,2540.0,4540.0,4540.0
+Madhya Pradesh,Satna,Satna APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2436.0,2450.0,2450.0
+Madhya Pradesh,Gwalior,Dabra APMC,Wheat,Wheat,FAQ,2026-07-23,2300.0,2550.0,2550.0
+Madhya Pradesh,Dewas,Dewas APMC,Wheat,Wheat,FAQ,2026-07-23,1650.0,3046.0,2520.0
+Madhya Pradesh,Datia,Bhander APMC,Wheat,Other,Non-FAQ,2026-07-23,2475.0,2475.0,2475.0
+Gujarat,Banaskanth,Deesa APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2565.0,2500.0
+Madhya Pradesh,Datia,Bhander APMC,Wheat,Mill Quality,FAQ,2026-07-23,2471.0,2557.0,2550.0
+Madhya Pradesh,Ujjain,Ujjain APMC,Wheat,Wheat,FAQ,2026-07-23,1801.0,2900.0,2570.0
+Maharashtra,Yavatmal,"Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",Wheat,Other,Local,2026-07-23,2550.0,2575.0,2562.0
+Madhya Pradesh,Shivpuri,Barad APMC,Wheat,Wheat,FAQ,2026-07-23,2350.0,2400.0,2400.0
+Gujarat,Banaskanth,Deesa(Bhildi) APMC,Wheat,Other,FAQ,2026-07-23,2450.0,2510.0,2500.0
+Madhya Pradesh,Narsinghpur,Gadarwada APMC,Wheat,Mill Quality,FAQ,2026-07-23,2408.0,2590.0,2586.0
+Madhya Pradesh,Mandla,Nainpur APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2325.0,2410.0,2410.0
+Madhya Pradesh,Chhindwara,Chhindwara APMC,Wheat,Wheat,FAQ,2026-07-23,2590.0,2701.0,2630.0
+Madhya Pradesh,Tikamgarh,Tikamgarh APMC,Wheat,Wheat,FAQ,2026-07-23,2425.0,2616.0,2590.0
+Madhya Pradesh,Panna,Ajaygarh APMC,Wheat,Mill Quality,FAQ,2026-07-23,2450.0,2465.0,2465.0
+Madhya Pradesh,Chhatarpur,LavKush Nagar(Laundi) APMC,Wheat,Mill Quality,FAQ,2026-07-23,2345.0,2351.0,2351.0
+Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Wheat,Wheat,FAQ,2026-07-23,2450.0,4600.0,2525.0
+Uttar Pradesh,Hardoi,Madhoganj APMC,Wheat,Dara,FAQ,2026-07-23,2430.0,2500.0,2458.24
+Uttar Pradesh,Banda,Baberu APMC,Wheat,Other,FAQ,2026-07-23,2400.0,2405.0,2401.18
+Uttar Pradesh,Jhansi,Mauranipur APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Madhya Pradesh,Vidisha,Vidisha APMC,Wheat,Wheat,FAQ,2026-07-23,2400.0,3552.0,2500.0
+Madhya Pradesh,Vidisha,Ganjbasoda APMC,Wheat,Malwa Shakti,FAQ,2026-07-23,2580.0,2635.0,2635.0
+Madhya Pradesh,Panna,Panna APMC,Wheat,Mill Quality,FAQ,2026-07-23,2436.0,2480.0,2480.0
+Maharashtra,Buldhana,"Bsk Krishi Bazar Private Limited, Mehkar, Dist Buldhana",Wheat,Other,Local,2026-07-23,2386.0,2386.0,2386.0
+Madhya Pradesh,Jabalpur,Paatan APMC,Wheat,Wheat,FAQ,2026-07-23,2525.0,2560.0,2555.0
+Gujarat,Sabarkantha,Modasa(Tintoi) APMC,Wheat,Lokwan,FAQ,2026-07-23,2500.0,2600.0,2600.0
+Gujarat,Panchmahals,Morva Hafad APMC,Wheat,Deshi,Local,2026-07-23,2000.0,2350.0,2175.0
+Gujarat,Banaskanth,Thara APMC,Wheat,Other,FAQ,2026-07-23,2475.0,2500.0,2487.5
+Gujarat,Sabarkantha,Bhiloda APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2850.0,2675.0
+Gujarat,Kheda,Kapadvanj APMC,Wheat,Other,Local,2026-07-23,2400.0,2500.0,2450.0
+Madhya Pradesh,Satna,Nagod APMC,Wheat,Wheat,FAQ,2026-07-23,2437.0,2540.0,2530.0
+Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Wheat,Wheat,FAQ,2026-07-23,2591.0,2591.0,2591.0
+Madhya Pradesh,Tikamgarh,Jatara APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2421.0,2440.0,2426.0
+Madhya Pradesh,Panna,Devandranagar APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2340.0,2440.0,2440.0
+Madhya Pradesh,Chhatarpur,Naugaon APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2345.0,2494.0,2460.0
+Madhya Pradesh,Sagar,Kesli APMC,Wheat,Wheat,FAQ,2026-07-23,2405.0,2485.0,2470.0
+Madhya Pradesh,Sagar,Deori APMC,Wheat,Local,FAQ,2026-07-23,2480.0,2485.0,2485.0
+Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2350.0,2450.0,2450.0
+Madhya Pradesh,Morena,Ambaha APMC,Wheat,Wheat,FAQ,2026-07-23,2400.0,2425.0,2425.0
+Madhya Pradesh,Shivpuri,Karera APMC,Wheat,Mill Quality,FAQ,2026-07-23,2320.0,2480.0,2450.0
+Madhya Pradesh,Dewas,Kannod APMC,Wheat,Wheat,FAQ,2026-07-23,2541.0,2646.0,2646.0
+Madhya Pradesh,Katni,Katni APMC,Wheat,Mill Quality,FAQ,2026-07-23,2360.0,2521.0,2500.0
+Madhya Pradesh,Khandwa,Harsood APMC,Wheat,Mill Quality,FAQ,2026-07-23,2490.0,2525.0,2490.0
+Madhya Pradesh,Sehore,Sehore APMC,Wheat,Wheat,FAQ,2026-07-23,2470.0,2768.0,2521.0
+Madhya Pradesh,Khandwa,Khandwa APMC,Wheat,Mill Quality,FAQ,2026-07-23,2470.0,2800.0,2690.0
+Uttar Pradesh,Bulandshahar,Khurja APMC,Wheat,Other,FAQ,2026-07-23,2200.0,2455.0,2337.17
+Uttar Pradesh,Amethi,Jafarganj APMC,Wheat,Dara,FAQ,2026-07-23,2300.0,2460.0,2342.29
+Uttar Pradesh,Ghaziabad,Hapur APMC,Wheat,Other,FAQ,2026-07-23,2550.0,2560.0,2553.85
+Uttar Pradesh,Shravasti,Bhinga APMC,Wheat,PBW-343,FAQ,2026-07-23,2430.0,2430.0,2430.0
+Madhya Pradesh,Raisen,Silvani APMC,Wheat,Wheat,FAQ,2026-07-23,2450.0,2526.0,2491.0
+Madhya Pradesh,Jabalpur,Sihora APMC,Wheat,Mill Quality,FAQ,2026-07-23,2350.0,2588.0,2580.0
+Madhya Pradesh,Raisen,Obedullaganj APMC,Wheat,Local,FAQ,2026-07-23,2525.0,2638.0,2525.0
+Madhya Pradesh,Sehore,Nasrullaganj APMC,Wheat,Wheat,FAQ,2026-07-23,2525.0,2650.0,2550.0
+Madhya Pradesh,Mandsaur,Garoth APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2385.0,2400.0,2400.0
+Madhya Pradesh,Mandsaur,Bhanpura APMC,Wheat,Mill Quality,FAQ,2026-07-23,2250.0,2400.0,2300.0
+Bihar,Sheikhpura,Shekhpura APMC,Wheat,147 Average,FAQ,2026-07-23,2500.0,2600.0,2550.0
+Madhya Pradesh,Ashoknagar,Mungawali APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2471.0,2471.0,2471.0
+Madhya Pradesh,Chhatarpur,Badamalhera APMC,Wheat,Mill Quality,Non-FAQ,2026-07-23,2450.0,2530.0,2530.0
+Madhya Pradesh,Dhar,Kukshi APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2500.0,2500.0,2500.0
+Madhya Pradesh,Sagar,Garhakota APMC,Wheat,Wheat,FAQ,2026-07-23,2505.0,2535.0,2530.0
+Madhya Pradesh,Ujjain,Nagda APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2455.0,2655.0,2555.0
+Madhya Pradesh,Hoshangabad,Bankhedi APMC,Wheat,Mill Quality,FAQ,2026-07-23,2550.0,2568.0,2566.0
+Madhya Pradesh,Raisen,Bareli APMC,Wheat,Mill Quality,FAQ,2026-07-23,2325.0,2562.0,2540.0
+Madhya Pradesh,Umariya,Umariya APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2201.0,2475.0,2475.0
+Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,Wheat,FAQ,2026-07-23,2475.0,2500.0,2500.0
+Maharashtra,Bhandara,Bhandara APMC,Wheat,Maharashtra 2189,Non-FAQ,2026-07-23,2375.0,2400.0,2385.0
+Madhya Pradesh,Hoshangabad,Itarsi APMC,Wheat,Mill Quality,FAQ,2026-07-23,2600.0,2614.0,2614.0
+Madhya Pradesh,Khandwa,Harsood APMC,Wheat,Wheat,Non-FAQ,2026-07-23,2403.0,2435.0,2435.0
+Uttar Pradesh,Kasganj,Kasganj APMC,Wheat,Medium,FAQ,2026-07-23,2520.0,2530.0,2523.71
+Uttar Pradesh,Bhadohi(Sant Ravi Nagar),Gopiganj APMC,Wheat,Deshi,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Chattisgarh,Mungeli,Mungeli APMC,Wheat,Local,FAQ,2026-07-23,2525.0,2564.0,2550.0
+Uttar Pradesh,Varanasi,Varanasi APMC,Wheat,Deshi,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Sitapur,Sitapur APMC,Wheat,Medium,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Sitapur,Sitapur APMC,Wheat,Dara,FAQ,2026-07-23,2530.0,2550.0,2540.6
+Uttar Pradesh,Sitapur,Sitapur APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,Wheat,Medium Fine,FAQ,2026-07-23,2450.0,2450.0,2450.0
+Uttar Pradesh,Sambhal,Muradabad APMC,Wheat,Local,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Meerut,Meerut APMC,Wheat,Dara,FAQ,2026-07-23,2600.0,2600.0,2600.0
+Uttar Pradesh,Lalitpur,Lalitpur APMC,Wheat,Deshi,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Uttar Pradesh,Lalitpur,Lalitpur APMC,Wheat,Dara,FAQ,2026-07-23,2350.0,2725.0,2510.82
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Wheat,Dara,FAQ,2026-07-23,2365.0,2615.0,2592.39
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Wheat,Deshi,FAQ,2026-07-23,2360.0,2360.0,2360.0
+Uttar Pradesh,Etawah,Etawah APMC,Wheat,Other,FAQ,2026-07-23,2425.0,2425.0,2425.0
+Uttar Pradesh,Hardoi,Shahabad(New Mandi) APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2400.0,2400.0
+Karnataka,Gadag,Gadag APMC,Wheat,White,FAQ,2026-07-23,2302.0,4712.0,2978.0
+Karnataka,Bidar,Basava Kalayana APMC,Wheat,Mexican,FAQ,2026-07-23,2200.0,2481.0,2350.0
+Karnataka,Vijayapura,Talikot APMC,Wheat,Local,FAQ,2026-07-23,2550.0,2550.0,2550.0
+Maharashtra,Palghar,Kalyan APMC,Wheat,Sharbati,FAQ,2026-07-23,3000.0,4000.0,3500.0
+Gujarat,Morbi,Morbi APMC,Wheat,Other,FAQ,2026-07-23,2350.0,2700.0,2525.0
+Gujarat,Rajkot,Rajkot APMC,Wheat,Lokwan,FAQ,2026-07-23,2350.0,2850.0,2600.0
+Gujarat,Mehsana,Mehsana(Jornang) APMC,Wheat,Other,Local,2026-07-23,2300.0,2500.0,2400.0
+Uttar Pradesh,Mahoba,Panwari APMC,Wheat,Other,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Uttar Pradesh,Mahoba,Panwari APMC,Wheat,MP 308,FAQ,2026-07-23,2350.0,2350.0,2350.0
+Maharashtra,Yavatmal,Yavatmal APMC,Wheat,Other,FAQ,2026-07-23,2605.0,2605.0,2605.0
+Uttar Pradesh,Ayodhya,Ayodhya APMC,Wheat,Dara Mill Quality,FAQ,2026-07-23,2550.0,2600.0,2576.48
+Uttar Pradesh,Fatehpur,Fatehpur APMC,Wheat,Medium,FAQ,2026-07-23,2405.0,2405.0,2405.0
+Uttar Pradesh,Fatehpur,Fatehpur APMC,Wheat,Dara,FAQ,2026-07-23,2400.0,2450.0,2431.91
+Uttar Pradesh,Bulandshahar,Anoop Shahar APMC,Wheat,Other,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Bulandshahar,Anoop Shahar APMC,Wheat,Kalyan,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Aligarh,Aligarh APMC,Wheat,Medium,FAQ,2026-07-23,2500.0,2505.0,2501.91
+Maharashtra,Nashik,Nandgaon APMC,Wheat,Maharashtra 2189,FAQ,2026-07-23,2585.0,2661.0,2585.0
+Maharashtra,Yavatmal,Digras APMC,Wheat,Other,Non-FAQ,2026-07-23,2495.0,2580.0,2565.0
+Maharashtra,Wardha,Wardha APMC,Wheat,Other,Non-FAQ,2026-07-23,2570.0,2570.0,2570.0
+Maharashtra,Solapur,Kurdwadi(Modnimb) APMC,Wheat,Other,FAQ,2026-07-23,2595.0,2640.0,2610.0
+Maharashtra,Solapur,Barshi APMC,Wheat,Other,FAQ,2026-07-23,2800.0,2800.0,2800.0
+Uttar Pradesh,Muzaffarnagar,Shahpur APMC,Wheat,Other,FAQ,2026-07-23,2520.0,2520.0,2520.0
+Maharashtra,Solapur,Karmala APMC,Wheat,Other,FAQ,2026-07-23,2650.0,2650.0,2650.0
+Uttar Pradesh,Etah,Aliganj APMC,Wheat,Deshi,FAQ,2026-07-23,2500.0,2500.0,2500.0
+Maharashtra,Sangli,Sangli APMC,Wheat,Other,FAQ,2026-07-23,3000.0,4000.0,3500.0
+Maharashtra,Pune,Baramati APMC,Wheat,Maharashtra 2189,FAQ,2026-07-23,2690.0,2950.0,2720.0
+Maharashtra,Parbhani,Tadkalas APMC,Wheat,Other,Non-FAQ,2026-07-23,2100.0,2500.0,2300.0
+Maharashtra,Mumbai,Mumbai APMC,Wheat,Other,FAQ,2026-07-23,2800.0,4800.0,3700.0
+Maharashtra,Nagpur,Umared APMC,Wheat,Other,Non-FAQ,2026-07-23,2300.0,2500.0,2400.0
+Maharashtra,Kolhapur,Kolhapur(Laxmipuri) APMC,Wheat,Other,FAQ,2026-07-23,2950.0,4200.0,3575.0
+Rajasthan,Chittorgarh,Begu APMC,Wheat,Other,Local,2026-07-23,2500.0,2500.0,2500.0
+Uttar Pradesh,Raebarelli,Bachranwa APMC,Wheat,Dara,FAQ,2026-07-23,2380.0,2500.0,2406.45
+Maharashtra,Chattrapati Sambhajinagar,Agricultural Produce Market Committee Sillod,Wheat,Other,Non-FAQ,2026-07-23,2400.0,2550.0,2500.0
+Maharashtra,Solapur,Dudhani APMC,Wheat,Maharashtra 2189,FAQ,2026-07-23,2600.0,2840.0,2677.0
+Madhya Pradesh,Harda,Sirali APMC,Wheat,Mill Quality,FAQ,2026-07-23,2520.0,2625.0,2550.0

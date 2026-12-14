@@ -1,0 +1,8 @@
+# secrets — never commit
+API_key_Telebot.txt
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
